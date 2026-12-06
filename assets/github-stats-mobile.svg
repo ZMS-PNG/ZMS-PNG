@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="526" viewBox="0 0 450 526" role="img" aria-labelledby="title">
-<title id="title">2026 年 100 次贡献、79 次提交，累计 13 个公开 PR，GitHub Readme Stats 活跃等级 C。数据更新于 2026-12-05。</title>
+<title id="title">2026 年 100 次贡献、79 次提交，累计 13 个公开 PR，GitHub Readme Stats 活跃等级 C。数据更新于 2026-12-06。</title>
 <style>text{font-family:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
 <path d="M10 1H440V9H449V516H441V525H10V517H1V10H10Z" fill="#1c1230" stroke="#594079" stroke-width="2"/>
 <text x="28" y="38" font-size="23" fill="#fff1d2" font-weight="600" text-anchor="start">GitHub 活动档案 / 2026</text>
@@ -38,6 +38,7 @@
 <rect x="88" y="415" width="9" height="9" fill="#30213f" />
 <rect x="88" y="428" width="9" height="9" fill="#30213f" />
 <rect x="88" y="441" width="9" height="9" fill="#30213f" />
+<text x="101" y="349" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">7月</text>
 <rect x="101" y="363" width="9" height="9" fill="#30213f" />
 <rect x="101" y="376" width="9" height="9" fill="#30213f" />
 <rect x="101" y="389" width="9" height="9" fill="#30213f" />
@@ -45,7 +46,6 @@
 <rect x="101" y="415" width="9" height="9" fill="#30213f" />
 <rect x="101" y="428" width="9" height="9" fill="#30213f" />
 <rect x="101" y="441" width="9" height="9" fill="#30213f" />
-<text x="114" y="349" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">7月</text>
 <rect x="114" y="363" width="9" height="9" fill="#30213f" />
 <rect x="114" y="376" width="9" height="9" fill="#30213f" />
 <rect x="114" y="389" width="9" height="9" fill="#30213f" />
@@ -67,6 +67,7 @@
 <rect x="140" y="415" width="9" height="9" fill="#30213f" />
 <rect x="140" y="428" width="9" height="9" fill="#30213f" />
 <rect x="140" y="441" width="9" height="9" fill="#30213f" />
+<text x="153" y="349" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">8月</text>
 <rect x="153" y="363" width="9" height="9" fill="#30213f" />
 <rect x="153" y="376" width="9" height="9" fill="#30213f" />
 <rect x="153" y="389" width="9" height="9" fill="#30213f" />
@@ -74,23 +75,22 @@
 <rect x="153" y="415" width="9" height="9" fill="#30213f" />
 <rect x="153" y="428" width="9" height="9" fill="#30213f" />
 <rect x="153" y="441" width="9" height="9" fill="#30213f" />
-<text x="166" y="349" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">8月</text>
-<rect x="166" y="363" width="9" height="9" fill="#30213f" />
-<rect x="166" y="376" width="9" height="9" fill="#30213f" />
+<rect x="166" y="363" width="9" height="9" fill="#744278" />
+<rect x="166" y="376" width="9" height="9" fill="#ff86b9" />
 <rect x="166" y="389" width="9" height="9" fill="#30213f" />
-<rect x="166" y="402" width="9" height="9" fill="#30213f" />
+<rect x="166" y="402" width="9" height="9" fill="#744278" />
 <rect x="166" y="415" width="9" height="9" fill="#30213f" />
-<rect x="166" y="428" width="9" height="9" fill="#30213f" />
-<rect x="166" y="441" width="9" height="9" fill="#30213f" />
-<rect x="179" y="363" width="9" height="9" fill="#744278" />
-<rect x="179" y="376" width="9" height="9" fill="#ff86b9" />
+<rect x="166" y="428" width="9" height="9" fill="#ff86b9" />
+<rect x="166" y="441" width="9" height="9" fill="#744278" />
+<rect x="179" y="363" width="9" height="9" fill="#df74a8" />
+<rect x="179" y="376" width="9" height="9" fill="#aa548e" />
 <rect x="179" y="389" width="9" height="9" fill="#30213f" />
-<rect x="179" y="402" width="9" height="9" fill="#744278" />
+<rect x="179" y="402" width="9" height="9" fill="#30213f" />
 <rect x="179" y="415" width="9" height="9" fill="#30213f" />
-<rect x="179" y="428" width="9" height="9" fill="#ff86b9" />
-<rect x="179" y="441" width="9" height="9" fill="#744278" />
-<rect x="192" y="363" width="9" height="9" fill="#df74a8" />
-<rect x="192" y="376" width="9" height="9" fill="#aa548e" />
+<rect x="179" y="428" width="9" height="9" fill="#30213f" />
+<rect x="179" y="441" width="9" height="9" fill="#30213f" />
+<rect x="192" y="363" width="9" height="9" fill="#30213f" />
+<rect x="192" y="376" width="9" height="9" fill="#30213f" />
 <rect x="192" y="389" width="9" height="9" fill="#30213f" />
 <rect x="192" y="402" width="9" height="9" fill="#30213f" />
 <rect x="192" y="415" width="9" height="9" fill="#30213f" />
@@ -103,6 +103,7 @@
 <rect x="205" y="415" width="9" height="9" fill="#30213f" />
 <rect x="205" y="428" width="9" height="9" fill="#30213f" />
 <rect x="205" y="441" width="9" height="9" fill="#30213f" />
+<text x="218" y="349" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">9月</text>
 <rect x="218" y="363" width="9" height="9" fill="#30213f" />
 <rect x="218" y="376" width="9" height="9" fill="#30213f" />
 <rect x="218" y="389" width="9" height="9" fill="#30213f" />
@@ -110,7 +111,6 @@
 <rect x="218" y="415" width="9" height="9" fill="#30213f" />
 <rect x="218" y="428" width="9" height="9" fill="#30213f" />
 <rect x="218" y="441" width="9" height="9" fill="#30213f" />
-<text x="231" y="349" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">9月</text>
 <rect x="231" y="363" width="9" height="9" fill="#30213f" />
 <rect x="231" y="376" width="9" height="9" fill="#30213f" />
 <rect x="231" y="389" width="9" height="9" fill="#30213f" />
@@ -132,6 +132,7 @@
 <rect x="257" y="415" width="9" height="9" fill="#30213f" />
 <rect x="257" y="428" width="9" height="9" fill="#30213f" />
 <rect x="257" y="441" width="9" height="9" fill="#30213f" />
+<text x="270" y="349" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">10月</text>
 <rect x="270" y="363" width="9" height="9" fill="#30213f" />
 <rect x="270" y="376" width="9" height="9" fill="#30213f" />
 <rect x="270" y="389" width="9" height="9" fill="#30213f" />
@@ -139,7 +140,6 @@
 <rect x="270" y="415" width="9" height="9" fill="#30213f" />
 <rect x="270" y="428" width="9" height="9" fill="#30213f" />
 <rect x="270" y="441" width="9" height="9" fill="#30213f" />
-<text x="283" y="349" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">10月</text>
 <rect x="283" y="363" width="9" height="9" fill="#30213f" />
 <rect x="283" y="376" width="9" height="9" fill="#30213f" />
 <rect x="283" y="389" width="9" height="9" fill="#30213f" />
@@ -161,6 +161,7 @@
 <rect x="309" y="415" width="9" height="9" fill="#30213f" />
 <rect x="309" y="428" width="9" height="9" fill="#30213f" />
 <rect x="309" y="441" width="9" height="9" fill="#30213f" />
+<text x="322" y="349" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">11月</text>
 <rect x="322" y="363" width="9" height="9" fill="#30213f" />
 <rect x="322" y="376" width="9" height="9" fill="#30213f" />
 <rect x="322" y="389" width="9" height="9" fill="#30213f" />
@@ -168,7 +169,6 @@
 <rect x="322" y="415" width="9" height="9" fill="#30213f" />
 <rect x="322" y="428" width="9" height="9" fill="#30213f" />
 <rect x="322" y="441" width="9" height="9" fill="#30213f" />
-<text x="335" y="349" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">11月</text>
 <rect x="335" y="363" width="9" height="9" fill="#30213f" />
 <rect x="335" y="376" width="9" height="9" fill="#30213f" />
 <rect x="335" y="389" width="9" height="9" fill="#30213f" />
@@ -197,15 +197,10 @@
 <rect x="374" y="415" width="9" height="9" fill="#30213f" />
 <rect x="374" y="428" width="9" height="9" fill="#30213f" />
 <rect x="374" y="441" width="9" height="9" fill="#30213f" />
+<text x="387" y="349" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">12月</text>
 <rect x="387" y="363" width="9" height="9" fill="#30213f" />
-<rect x="387" y="376" width="9" height="9" fill="#30213f" />
-<rect x="387" y="389" width="9" height="9" fill="#30213f" />
-<rect x="387" y="402" width="9" height="9" fill="#30213f" />
-<rect x="387" y="415" width="9" height="9" fill="#30213f" />
-<rect x="387" y="428" width="9" height="9" fill="#30213f" />
-<rect x="387" y="441" width="9" height="9" fill="#30213f" />
 <text x="28" y="385" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">一</text>
 <text x="28" y="411" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">三</text>
 <text x="28" y="437" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">五</text>
-<text x="28" y="492" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">更新于 2026-12-05 · GitHub 公开数据</text>
+<text x="28" y="492" font-size="18" fill="#c4aedf" font-weight="400" text-anchor="start">更新于 2026-12-06 · GitHub 公开数据</text>
 </svg>
